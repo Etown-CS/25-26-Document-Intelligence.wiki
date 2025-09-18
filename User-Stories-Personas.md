@@ -7,37 +7,37 @@
 - Title: Lead Data Scientist at Nearly Human AI 
 
 **Story:**  
-Matthew oversees the data science team responsible for training, validating, and improving Nearly Human’s AI models. He collaborates with product managers and client stakeholders to ensure AI assistants are accurate, reliable, and compliant with banking regulations. He is motivated by building trust with clients and improving model performance over time. Matthew often faces pressure to show measurable ROI while balancing model quality, security, and integration constraints.  
+Matthew oversees the data science team responsible for deploying RAG systems with pgvector and LLM-based automation. He collaborates with product managers and client stakeholders to ensure retrieval quality is strong and AI-powered document tools deliver measurable ROI. He often faces the challenge of balancing cutting-edge AI features with reliable infrastructure and compliance requirements. He’s motivated by improving model performance while minimizing manual overhead in data ingestion and embeddings.  
 
 **Goals:**  
-- Collect structured, high-quality data from escalations to continuously improve AI models.  
-- Monitor AI performance to identify where human intervention is necessary and guide product refinements.  
-- Ensure secure, compliant integration with client systems to build trust and facilitate adoption.  
+- Use a Dockerized preprocessing pipeline to streamline ingestion and embedding updates.
+- Monitor retrieval performance with metadata and confidence scoring.
+- Implement intelligent automation (e.g., merging redundant sections, rephrasing content) without sacrificing control or auditability.  
 
 ## Jordan Smith
 - Education: Bachelor’s in Business Administration  
-- Title: Customer Support Agent at a community bank
+- Title: Document Manager
 
 **Story:**  
-Jordan handles dozens of inquiries from both customers and internal employees every day. They are tech-savvy but easily frustrated when tools slow them down. Jordan often feels rushed, as customer satisfaction scores are tied directly to their performance reviews. They’ve had cases where escalations take too long because managers lack context, leading to duplicate questions and annoyed customers.  
+Jordan manages thousands of regulatory and policy documents that employees depend on daily. They are detail-oriented but frustrated by duplicate content, unclear chunk divisions, and inconsistent tagging. Jordan is not highly technical but understands the importance of metadata and organization for compliance and efficiency. They want a user-friendly interface that allows tagging, annotating, and reviewing document sections without breaking existing structure.
 
 **Goals:**  
-- Quickly answer routine policy and compliance questions using the AI bot.  
-- Escalate cases smoothly, with the AI providing a conversation summary so customers don’t repeat themselves.  
-- Mark tickets as resolved in-chat to save time on manual logging.  
+- Browse, tag, and annotate document chunks with linked metadata.
+- Keep document storage organized and auditable.
+- Ensure on-prem DOCX/PDFs remain the source of truth while syncing updates to pgvector automatically.  
 
 
 ## Priya Doe
 - Education: Master’s in Finance & Risk Management  
-- Title: Compliance Manager
+- Title: Senior Editor
 
 **Story:**  
-Priya leads a small compliance team and is often the “last stop” when cases are escalated. She’s detail-oriented and values accuracy over speed but is under pressure from leadership to reduce resolution times. Priya is concerned about audit trails and has been frustrated by incomplete escalation notes in the past. She is open to AI assistance, as long as it stays reliable, transparent, and doesn’t create compliance risks.  
+Priya leads a team of editors responsible for reviewing and updating large volumes of compliance manuals and technical documentation. She frequently encounters redundant or outdated sections, which can confuse end-users. While she’s comfortable editing content, she relies on tools that highlight redundancies and surface confidence scores to guide editing decisions. She’s motivated by producing clear, accurate documents that minimize user errors.
 
 **Goals:**  
-- Receive complete conversation histories and summaries when an issue is escalated.  
-- Leverage AI-suggested next steps without losing human oversight.  
-- Ensure all escalations are properly logged for audits and reporting.  
+- Edit chunks inline to improve clarity while preserving annotations.
+- Use similarity scores to identify and merge redundant sections.
+- Review AI-suggested rephrasings or flags before approving updates to the master documents and vector database. 
 
 
 ## User stories
