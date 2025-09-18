@@ -1,6 +1,6 @@
 ## Questions and Answers
 Q. Are there any rough sketches for how the website should look like/function?
-  Q1. Are there specific UI elements that you want/need to have?
+  Q1. Are there specific UI elements that you want/need to have?<\n>
 A. 
 
 Q. What types of documents/data will this UI being acting on?
