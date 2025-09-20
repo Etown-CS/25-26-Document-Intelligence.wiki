@@ -41,14 +41,18 @@ Lauren acts as a bridge between leadership, technical teams, and clients. While 
 
 
 ## User stories
+1. As Jamison, I want a secure login through Microsoft SAML so that I can ensure enterprise client data remains protected.
 
-### Preliminary User Stories
-1. As {insert persona name - doc manager}, I want to be able to browse docs, view chunk trees with metadata, and utilize tags so that I can keep document storage organized.
+2. As Lauren, I want to quickly search across documents and chunks for keywords and relevant information so that I can have instant access to necessary information.
 
-2. As {insert persona name - doc manager}, I want to quickly be able to leave comments/annotations so that anyone viewing the edits can follow the editing decisions.
+3. As Jamison, I want to edit documents directly in the web-based DOCX editor so that I can make adjustments without relying on the technical staff.
 
-3. As {insert persona name - editor}, I want to be able to edit a chunk inline so that I can improve clarity if needed without breaking annotations.
+4. As Matthew, I want to be able to view metadata, so that I can evaluate and retrieval and debug embedding issues.
 
-4. As {insert persona name - editor}, I want to view similarity scores between chunks so that I can identify and remove redundancies.
+5. As Lauren, I want to be able to track changes, so that I can report changes to stakeholders.
 
-5. As {insert persona name - programmer}, I want a docker image that handles the overhead of ingesting documents, so that we have consistent embeddings.
+6. As Matthew, I want to be able to tag and organize document chunks in the RAG UI so that I can improve retrieval quality.
+
+7. As Jamison, I want the system to suggest intelligent changes such as a merge or rephrasing, so that documents are continuously improved with minimal manual effort.
+
+8. As Jamison, I want tenant-based separation of workspaces so that each client's documents remain isolated and compliant.
