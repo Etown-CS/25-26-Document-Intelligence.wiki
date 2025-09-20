@@ -1,7 +1,8 @@
 # Personas
 
 ## Matthew Grohotolski
- 
+![matthew](https://github.com/user-attachments/assets/0cb36afd-7090-4c8d-a5c0-ac91fd75cfe0)
+
 **Education:**  
   - Bachelor’s in Computer Science and Data Science, Elizabethtown College  
   - Master of Applied Data Science, University of Michigan
@@ -14,18 +15,20 @@ Matthew graduated from Elizabethtown College in 2022 and is the Lead Data Scient
 **Goals:**  
 - Ensure the document chunk management platform improves retrieval performance.
 - Use metadata and confidence scores to debug and refine document embeddings.
-- Provide technical support that empowers managers without creating bottlenecks. 
+- Guide the integration of the intelligent automation engine so edits (e.g., merging redundant sections) properly sync with both the database and the original documents. 
 
 ## Jamison Rotz
+![jamison](https://github.com/user-attachments/assets/ecbe719b-eb77-42d8-9e99-ce975d181ba7)
+
 - Education: Bachelor’s in Computer Science, Shippensburg University of Pennsylvania
 - Title: CEO and Founder of Nearly Human & Manada Technology
 
 **Story:**  
-Jamison has over 12 years of AI/ML experience and is the founder and strategic leader of both both Nearly Human and Manada Technology. He is focused on scaling Nearly Human’s AI offerings for private-sector clients such as banks. He’s passionate about fostering a strong team culture, driving innovation, and bringing students into projects that push emerging technology forward.
+Jamison has over 12 years of AI/ML experience and is the founder and strategic leader of both both Nearly Human and Manada Technology. He is focused on scaling Nearly Human’s AI offerings for private-sector clients such as banks. He’s passionate about fostering a strong team culture, driving innovation, and bringing students into projects that push emerging technology forward. He is interested in ensuring the RAG UI delivers measurable value by reducing manual document maintenance and improving client efficiency.
 
 **Goals:**  
 - Ensure the system delivers business value to private-sector clients (e.g., banks).
-- Oversee seamless integration of client-managed docs with Nearly Human’s systems.
+- Oversee seamless integration of client-managed DOCX/PDFs with the pgvector-based RAG UI.
 - Maintain high-quality, efficient workflows across technical and non-technical users.
 
 ## Lauren Truett
