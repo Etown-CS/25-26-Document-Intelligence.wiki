@@ -1,43 +1,43 @@
 # Personas
 
-## Placeholders
-
 ## Matthew Grohotolski
-- Education: Master’s in Applied Data Science 
-- Title: Lead Data Scientist at Nearly Human AI 
+ 
+**Education:**  
+  - Bachelor’s in Computer Science and Data Science, Elizabethtown College  
+  - Master of Applied Data Science, University of Michigan
+
+**Title:** Lead Data Scientist at Nearly Human
 
 **Story:**  
-Matthew oversees the data science team responsible for deploying RAG systems with pgvector and LLM-based automation. He collaborates with product managers and client stakeholders to ensure retrieval quality is strong and AI-powered document tools deliver measurable ROI. He often faces the challenge of balancing cutting-edge AI features with reliable infrastructure and compliance requirements. He’s motivated by improving model performance while minimizing manual overhead in data ingestion and embeddings.  
+Matthew graduated from Elizabethtown College in 2022 and is the Lead Data Scientist at Nearly Human. He manages data pipelines, embeddings, and applied AI/ML solutions that directly impact client workflows. He collaborates with product managers and client stakeholders to ensure retrieval quality is strong and AI-powered document tools deliver measurable ROI. While he thrives on solving complex data problems, he often has to step in when managers run into issues they can’t resolve.
 
 **Goals:**  
-- Use a Dockerized preprocessing pipeline to streamline ingestion and embedding updates.
-- Monitor retrieval performance with metadata and confidence scoring.
-- Implement intelligent automation (e.g., merging redundant sections, rephrasing content) without sacrificing control or auditability.  
+- Ensure the document chunk management platform improves retrieval performance.
+- Use metadata and confidence scores to debug and refine document embeddings.
+- Provide technical support that empowers managers without creating bottlenecks. 
 
-## Jordan Smith
-- Education: Bachelor’s in Business Administration  
-- Title: Document Manager
+## Jamison Rotz
+- Education: Bachelor’s in Computer Science, Shippensburg University of Pennsylvania
+- Title: CEO and Founder of Nearly Human & Manada Technology
 
 **Story:**  
-Jordan manages thousands of regulatory and policy documents that employees depend on daily. They are detail-oriented but frustrated by duplicate content, unclear chunk divisions, and inconsistent tagging. Jordan is not highly technical but understands the importance of metadata and organization for compliance and efficiency. They want a user-friendly interface that allows tagging, annotating, and reviewing document sections without breaking existing structure.
+Jamison has over 12 years of AI/ML experience and is the founder and strategic leader of both both Nearly Human and Manada Technology. He is focused on scaling Nearly Human’s AI offerings for private-sector clients such as banks. He’s passionate about fostering a strong team culture, driving innovation, and bringing students into projects that push emerging technology forward.
 
 **Goals:**  
-- Browse, tag, and annotate document chunks with linked metadata.
-- Keep document storage organized and auditable.
-- Ensure on-prem DOCX/PDFs remain the source of truth while syncing updates to pgvector automatically.  
+- Ensure the system delivers business value to private-sector clients (e.g., banks).
+- Oversee seamless integration of client-managed docs with Nearly Human’s systems.
+- Maintain high-quality, efficient workflows across technical and non-technical users.
 
-
-## Priya Doe
-- Education: Master’s in Finance & Risk Management  
-- Title: Senior Editor
+## Lauren Truett
+- Title: Executive Assistant at Manada/Nearly Human.
 
 **Story:**  
-Priya leads a team of editors responsible for reviewing and updating large volumes of compliance manuals and technical documentation. She frequently encounters redundant or outdated sections, which can confuse end-users. While she’s comfortable editing content, she relies on tools that highlight redundancies and surface confidence scores to guide editing decisions. She’s motivated by producing clear, accurate documents that minimize user errors.
+Lauren acts as a bridge between leadership, technical teams, and clients. While she isn’t a primary technical user, she plays a critical role in communication, organization, and ensuring smooth operations. She often prepares reports, coordinates meetings, and helps track project progress across stakeholders. Her challenge is making sure that information is accurate, clear, and accessible for both technical and non-technical audiences.
 
 **Goals:**  
-- Edit chunks inline to improve clarity while preserving annotations.
-- Use similarity scores to identify and merge redundant sections.
-- Review AI-suggested rephrasings or flags before approving updates to the master documents and vector database. 
+- Facilitate smooth collaboration between clients, managers, and Nearly Human’s team.
+- Ensure project updates are accessible and clearly communicated to stakeholders.
+- Support documentation and organization around system use.
 
 
 ## User stories
