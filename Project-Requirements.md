@@ -4,12 +4,13 @@
 2. Track document history/versions
 3. Search for documents or parts of documents
 4. Export documents
+5. Tag system for RAG system improvement
 
 ## Desired
 1. Automated document preprocessor (possibly with Docker)
 2. User can interact directly with database using API
-3. Users will have different access levels based on clearance
-* User clearance will be based on company provided credentials
+3. Tenant-division that works with SAML single sign-on
 
 ## Aspirational/Additional
-* TBD
+1. Experimentation with various embedding models and methods to improve result quality
+2. More TBD
