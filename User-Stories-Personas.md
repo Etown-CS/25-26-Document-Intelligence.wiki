@@ -43,7 +43,7 @@ Lauren acts as a bridge between leadership, technical teams, and clients. While 
 - Support documentation and organization around system use.
 
 
-## User stories
+# User stories
 1. As Jamison, I want a secure login through Microsoft SAML so that I can ensure enterprise client data remains protected.
 
 2. As Lauren, I want to quickly search across documents and chunks for keywords and relevant information so that I can have instant access to necessary information.
